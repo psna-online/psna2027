@@ -177,7 +177,7 @@ p  { margin-bottom: 1em; max-width: 72ch; }
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: rgba(0, 0, 0, 0.35);
+  background: rgba(0, 0, 0, 0.6);
   pointer-events: none;
 }
 
